@@ -9,7 +9,7 @@ const Navbar = () => {
     <div> {/* Contenedor principal */}
       
       {/* Título de la aplicación */}
-      <h1>My React App</h1>
+      <h1>Conocer Mas Sobre React</h1>
 
       {/* Salto de línea */}
       <br />
