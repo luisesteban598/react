@@ -6,27 +6,39 @@ const Navbar = () => {
 
   // El return contiene lo que se va a renderizar en pantalla (HTML en JSX)
   return (
-    <div> {/* Contenedor principal */}
-      
-      {/* Título de la aplicación */}
-      <h1>Conocer Mas Sobre React</h1>
+    
+    // Header: contiene el encabezado principal de la página
+    <header>
 
-      {/* Salto de línea */}
-      <br />
+      {/* Título principal de la aplicación */}
+      <h1>Conocer Más Sobre React</h1>
 
-      {/* Etiqueta de navegación */}
+      {/* Nav: sección de navegación */}
       <nav>
-        <ul> {/* Lista no ordenada */}
-          
-          {/* Elementos del menú */}
-          <li>Inicio</li>
-          <li>Acerca de</li>
-          <li>Contacto</li>
+
+        {/* Lista no ordenada para el menú */}
+        <ul>
+
+          {/* Cada li representa una opción del menú */}
+          <li>
+            {/* Enlace a la sección Inicio */}
+            <a href="#">Inicio</a>
+          </li>
+
+          <li>
+            {/* Enlace a la sección Acerca de */}
+            <a href="#">Acerca de</a>
+          </li>
+
+          <li>
+            {/* Enlace a la sección Contacto */}
+            <a href="#">Contacto</a>
+          </li>
 
         </ul>
       </nav>
 
-    </div>
+    </header>
   )
 }
 
